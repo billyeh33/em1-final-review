@@ -117,7 +117,7 @@ footer{color:var(--mute);font-size:14px}
 <path d="M120,215 l-6,10" stroke="#fff27a" stroke-width="3" marker-end="url(#ar)"/>
 <path d="M300,105 l6,-10" stroke="#fff27a" stroke-width="3" marker-end="url(#ar)"/>
 <circle cx="210" cy="92" r="5" fill="#fff27a"/><text x="202" y="84" fill="#fff27a" font-size="15" text-anchor="end">殘磁 Mr</text>
-<circle cx="150" cy="160" r="5" fill="#fff27a"/><text x="146" y="182" fill="#fff27a" font-size="15" text-anchor="end">−Hc 矯頑場</text>
+<circle cx="150" cy="160" r="5" fill="#fff27a"/><text x="132" y="182" fill="#fff27a" font-size="15" text-anchor="end">−Hc 矯頑場</text>
 <circle cx="345" cy="56" r="5" fill="#fff"/><text x="350" y="46" fill="#fff" font-size="15" text-anchor="end">飽和 Ms</text>
 <text x="400" y="215" fill="#b0b0b5" font-size="14" text-anchor="end">虛線：初始磁化曲線</text>
 </svg>
@@ -172,7 +172,7 @@ footer{color:var(--mute);font-size:14px}
 <line x1="180" y1="150" x2="305" y2="42" stroke="var(--ink)" stroke-dasharray="5 4"/>
 <circle cx="305" cy="42" r="4" fill="var(--ink)"/><text x="276" y="34" fill="var(--ink)" font-size="14">觀察點 (r,θ)</text>
 <path d="M180,115 A35,35 0 0 1 206.5,127.1" fill="none" stroke="var(--ink)"/><text x="190" y="110" fill="var(--ink)" font-size="14">θ</text>
-<line x1="60" y1="110" x2="60" y2="50" stroke="var(--red)" stroke-width="2.5" marker-end="url(#g1b)"/><text x="70" y="84" fill="var(--red)" font-size="14">p = 2qa ẑ</text>
+<line x1="60" y1="110" x2="60" y2="50" stroke="var(--red)" stroke-width="2.5" marker-end="url(#g1b)"/><text x="70" y="84" fill="var(--red)" font-size="14">p = 2qa <tspan font-family="STIX Two Text,Times New Roman,serif" font-size="1.15em">ẑ</tspan></text>
 </svg><figcaption>兩顆 −2q 左右對稱，對 p 的貢獻抵消，只剩 z 方向</figcaption></figure>
 <div class="sol"><ol class="steps">
 <li><b>寫：</b>$Q=\sum q_i=3q+q-2q-2q=0$，所以 monopole term 為零，遠處由 dipole term 主導。
@@ -196,14 +196,14 @@ footer{color:var(--mute);font-size:14px}
 <line x1="15" y1="100" x2="228" y2="100" stroke="var(--mute)"/><line x1="120" y1="190" x2="120" y2="10" stroke="var(--mute)"/>
 <text x="225" y="118" fill="var(--ink)" font-size="14" text-anchor="end">H</text><text x="127" y="20" fill="var(--ink)" font-size="14">M</text>
 <line x1="35" y1="145" x2="205" y2="55" stroke="var(--blue)" stroke-width="3.5"/>
-<text x="205" y="118" fill="var(--ink)" font-size="12" text-anchor="middle">+H₀</text><text x="35" y="92" fill="var(--ink)" font-size="12" text-anchor="middle">−H₀</text>
-<text x="130" y="175" fill="var(--blue)" font-size="13">M = χm H，χm＞0</text></svg>
+<text x="192" y="118" fill="var(--ink)" font-size="12" text-anchor="middle">+H₀</text><text x="35" y="92" fill="var(--ink)" font-size="12" text-anchor="middle">−H₀</text>
+<text x="126" y="182" fill="var(--blue)" font-size="12">M=χmH，χm＞0</text></svg>
 <figcaption>(a) 順磁：過原點、斜率正，來回同一條</figcaption></figure>
 <figure class="fig"><svg viewBox="0 0 240 200" width="240" role="img" aria-label="反磁 M 對 H 為負斜率直線">
 <line x1="15" y1="100" x2="228" y2="100" stroke="var(--mute)"/><line x1="120" y1="190" x2="120" y2="10" stroke="var(--mute)"/>
 <text x="225" y="118" fill="var(--ink)" font-size="14" text-anchor="end">H</text><text x="127" y="20" fill="var(--ink)" font-size="14">M</text>
 <line x1="35" y1="70" x2="205" y2="130" stroke="var(--blue)" stroke-width="3.5"/>
-<text x="130" y="175" fill="var(--blue)" font-size="13">χm＜0，M 跟場反向</text></svg>
+<text x="14" y="182" fill="var(--blue)" font-size="12">χm＜0</text></svg>
 <figcaption>反磁：斜率負（題目沒問也可以順手畫）</figcaption></figure>
 <figure class="fig"><svg viewBox="0 0 300 240" width="300" role="img" aria-label="鐵磁磁滯迴圈與 7 個關鍵點">
 <line x1="15" y1="120" x2="288" y2="120" stroke="var(--mute)"/><line x1="150" y1="228" x2="150" y2="10" stroke="var(--mute)"/>
@@ -214,8 +214,8 @@ footer{color:var(--mute);font-size:14px}
 <g fill="var(--ink)" font-size="13" font-weight="700">
 <circle cx="150" cy="120" r="4"/><text x="156" y="136">①</text>
 <circle cx="250" cy="44" r="4"/><text x="256" y="40">② Ms</text>
-<circle cx="150" cy="68" r="4"/><text x="130" y="60">③ Mr</text>
-<circle cx="104" cy="120" r="4"/><text x="60" y="114">④ −Hc</text>
+<circle cx="150" cy="68" r="4"/><text x="104" y="58">③ Mr</text>
+<circle cx="104" cy="120" r="4"/><text x="44" y="112">④ −Hc</text>
 <circle cx="50" cy="196" r="4"/><text x="20" y="216">⑤ −Ms</text>
 <circle cx="150" cy="172" r="4"/><text x="156" y="190">⑥ −Mr</text>
 <circle cx="196" cy="120" r="4"/><text x="202" y="138">⑦ Hc</text></g>
@@ -245,12 +245,12 @@ footer{color:var(--mute);font-size:14px}
 <circle cx="130" cy="130" r="68" fill="none" stroke="var(--ink)" stroke-dasharray="6 5"/>
 <circle cx="130" cy="130" r="118" fill="none" stroke="var(--ink)" stroke-dasharray="6 5" opacity=".6"/>
 <text x="130" y="135" fill="#fff" font-size="16" text-anchor="middle" font-weight="700">Q</text>
-<line x1="130" y1="130" x2="100" y2="100" stroke="var(--ink)"/><text x="98" y="96" fill="var(--ink)" font-size="13">a</text>
+<line x1="130" y1="130" x2="100" y2="100" stroke="var(--ink)"/><text x="114" y="108" fill="#fff" font-size="13">a</text>
 <line x1="130" y1="130" x2="130" y2="35" stroke="var(--blue)"/><text x="134" y="52" fill="var(--blue)" font-size="13">b</text>
-<text x="128" y="210" fill="var(--blue)" font-size="14">介質 ε</text>
+<text x="130" y="217" text-anchor="middle" fill="var(--blue)" font-size="13">介質 ε</text>
 <text x="235" y="40" fill="var(--ink)" font-size="14">真空 ε₀</text>
 <line x1="325" y1="130" x2="140" y2="130" stroke="var(--red)" stroke-width="2.5" marker-end="url(#g3a)"/>
-<text x="250" y="122" fill="var(--red)" font-size="13">從 ∞ 積到 0</text>
+<text x="328" y="122" fill="var(--red)" font-size="12" text-anchor="end">從 ∞ 積到 0</text>
 </svg><figcaption>灰色金屬、藍色介質，虛線是高斯面</figcaption></figure>
 <figure class="fig"><svg viewBox="0 0 340 210" width="340" role="img" aria-label="E 對 r 的圖，在 a 與 b 處不連續">
 <line x1="40" y1="180" x2="335" y2="180" stroke="var(--mute)"/><line x1="40" y1="190" x2="40" y2="15" stroke="var(--mute)"/>
@@ -262,7 +262,7 @@ footer{color:var(--mute);font-size:14px}
 <line x1="150" y1="151.1" x2="150" y2="124.3" stroke="var(--red)" stroke-dasharray="3 3"/>
 <text x="90" y="198" fill="var(--ink)" font-size="13" text-anchor="middle">a</text><text x="150" y="198" fill="var(--ink)" font-size="13" text-anchor="middle">b</text>
 <text x="96" y="40" fill="var(--ink)" font-size="12">Q/(4πεr²)</text><text x="170" y="120" fill="var(--ink)" font-size="12">Q/(4πε₀r²)</text>
-<text x="44" y="170" fill="var(--ink)" font-size="12">金屬內 0</text>
+<text x="40" y="170" fill="var(--ink)" font-size="11">金屬內 0</text>
 </svg><figcaption>E 在 b 往上跳：出了介質就沒有 bound charge 遮蔽</figcaption></figure>
 </div>
 <div class="sol"><ol class="steps">
@@ -283,7 +283,7 @@ $\ a\lt r\lt b:\ \mathbf E=\dfrac{Q}{4\pi\epsilon r^2}\hat{\mathbf r}$，$\ r\gt
 <div class="prob" id="g4"><h4>G4　給凍結極化 P，求 bound charge 和三區電場（4.15、4.10）</h4>
 <figure class="orig"><img src="img/e2.png" width="1488" height="681" loading="lazy" alt="2025 final exam question 2"><figcaption>原題截圖：2025 期末考第 2 題</figcaption></figure>
 <p class="src">去年原題：內半徑 $a$、外半徑 $b$ 的厚球殼，$\mathbf P=\dfrac kr\hat{\mathbf r}$，沒有自由電荷。求 $r\lt a$、$a\lt r\lt b$、$r\gt b$ 的電場。</p>
-<figure class="fig"><svg viewBox="0 0 440 270" width="440" role="img" aria-label="厚球殼的徑向極化、內外表面 bound charge 與三個高斯面">
+<figure class="fig"><svg viewBox="0 0 480 270" width="480" role="img" aria-label="厚球殼的徑向極化、內外表面 bound charge 與三個高斯面">
 <defs><marker id="g4a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--blue)"/></marker></defs>
 <circle cx="140" cy="135" r="100" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/>
 <circle cx="140" cy="135" r="48" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>
@@ -299,12 +299,12 @@ $\ a\lt r\lt b:\ \mathbf E=\dfrac{Q}{4\pi\epsilon r^2}\hat{\mathbf r}$，$\ r\gt
 <text x="140" y="140" fill="var(--ink)" font-size="13" text-anchor="middle">①</text>
 <text x="210" y="112" fill="var(--ink)" font-size="13">②</text><text x="258" y="40" fill="var(--ink)" font-size="13">③</text>
 <g font-size="13" fill="var(--ink)">
-<text x="290" y="80">藍箭頭：P = (k/r) r̂</text>
+<text x="290" y="80">藍箭頭：P = (k/r) <tspan font-family="STIX Two Text,Times New Roman,serif" font-size="1.15em">r̂</tspan></text>
 <text x="290" y="104" fill="var(--blue)">內表面 σb = −k/a</text>
 <text x="290" y="128" fill="var(--red)">外表面 σb = +k/b</text>
 <text x="290" y="152">殼內 ρb = −k/r²</text>
 <text x="290" y="184">① r＜a：E = 0</text>
-<text x="290" y="206">② a＜r＜b：E = −k/(ε₀r) r̂</text>
+<text x="290" y="206">② a＜r＜b：E = −k/(ε₀r) <tspan font-family="STIX Two Text,Times New Roman,serif" font-size="1.15em">r̂</tspan></text>
 <text x="290" y="228">③ r＞b：E = 0</text></g>
 </svg><figcaption>P 往外指，所以內表面露出負端、外表面露出正端</figcaption></figure>
 <div class="sol"><ol class="steps">
@@ -330,10 +330,10 @@ $\ a\lt r\lt b:\ \mathbf E=\dfrac{Q}{4\pi\epsilon r^2}\hat{\mathbf r}$，$\ r\gt
 <p class="src">去年原題：slab 1 厚 $a$、介電係數 $\epsilon_1$，slab 2 厚 $b$、$\epsilon_2$，上板 $+\sigma$、下板 $-\sigma$，面積 $A$。</p>
 <figure class="fig"><svg viewBox="0 0 420 250" width="420" role="img" aria-label="雙層介質電容與藥盒高斯面、bound charge">
 <defs><marker id="g5a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--blue)"/></marker></defs>
-<rect x="40" y="28" width="260" height="12" fill="var(--ink)"/><text x="20" y="40" fill="var(--red)" font-size="15">+σ</text>
+<rect x="40" y="28" width="260" height="12" fill="var(--ink)"/><text x="14" y="40" fill="var(--red)" font-size="15">+σ</text>
 <rect x="40" y="40" width="260" height="70" fill="var(--soft)" stroke="var(--line)"/>
 <rect x="40" y="110" width="260" height="90" fill="var(--line)"/>
-<rect x="40" y="200" width="260" height="12" fill="var(--ink)"/><text x="20" y="212" fill="var(--blue)" font-size="15">−σ</text>
+<rect x="40" y="200" width="260" height="12" fill="var(--ink)"/><text x="14" y="212" fill="var(--blue)" font-size="15">−σ</text>
 <text x="200" y="80" fill="var(--ink)" font-size="14">slab 1：a、ε₁</text><text x="200" y="160" fill="var(--ink)" font-size="14">slab 2：b、ε₂</text>
 <g stroke="var(--blue)" stroke-width="2.5" marker-end="url(#g5a)"><line x1="80" y1="50" x2="80" y2="100"/><line x1="80" y1="125" x2="80" y2="190"/></g>
 <text x="88" y="80" fill="var(--blue)" font-size="13">D = σ</text><text x="88" y="160" fill="var(--blue)" font-size="13">D = σ</text>
@@ -366,7 +366,7 @@ $\ a\lt r\lt b:\ \mathbf E=\dfrac{Q}{4\pi\epsilon r^2}\hat{\mathbf r}$，$\ r\gt
 <figure class="fig"><svg viewBox="0 0 320 280" width="320" role="img" aria-label="單一圓線圈，軸上一點的 dB 與分量">
 <defs><marker id="g6a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--red)"/></marker>
 <marker id="g6b" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--blue)"/></marker></defs>
-<line x1="160" y1="270" x2="160" y2="15" stroke="var(--mute)"/><text x="166" y="22" fill="var(--ink)" font-size="14">z</text>
+<line x1="160" y1="270" x2="160" y2="15" stroke="var(--mute)"/><text x="146" y="22" fill="var(--ink)" font-size="14">z</text>
 <ellipse cx="160" cy="225" rx="100" ry="24" fill="none" stroke="var(--ink)" stroke-width="2.5"/>
 <line x1="160" y1="225" x2="60" y2="225" stroke="var(--ink)"/><text x="105" y="242" fill="var(--ink)" font-size="13">R</text>
 <line x1="60" y1="225" x2="160" y2="90" stroke="var(--ink)" stroke-dasharray="5 4"/><text x="90" y="150" fill="var(--ink)" font-size="14">𝓇</text>
@@ -416,9 +416,9 @@ $\ a\lt r\lt b:\ \mathbf E=\dfrac{Q}{4\pi\epsilon r^2}\hat{\mathbf r}$，$\ r\gt
 <circle cx="135" cy="135" r="108" fill="none" stroke="var(--red)" stroke-dasharray="5 4" stroke-width="2"/>
 <path d="M173,135 l0,-14" stroke="var(--red)" stroke-width="2.5" marker-end="url(#g7a)"/>
 <path d="M243,135 l0,-16" stroke="var(--red)" stroke-width="2.5" marker-end="url(#g7a)"/>
-<text x="180" y="150" fill="var(--red)" font-size="12">s＜R</text><text x="248" y="152" fill="var(--red)" font-size="12">s＞R</text>
+<text x="128" y="158" fill="var(--red)" font-size="12">s＜R</text><text x="248" y="152" fill="var(--red)" font-size="12">s＞R</text>
 <line x1="135" y1="135" x2="85" y2="85" stroke="var(--ink)"/><text x="78" y="80" fill="var(--ink)" font-size="13">R</text>
-<text x="20" y="262" fill="var(--blue)" font-size="12">● 電流射出紙面，H、B 沿 φ̂ 繞圈</text>
+<text x="20" y="262" fill="var(--blue)" font-size="12">● 電流射出紙面，H、B 沿 <tspan font-family="STIX Two Text,Times New Roman,serif" font-size="1.15em">φ̂</tspan> 繞圈</text>
 </svg><figcaption>截面圖，虛線是兩個安培迴路</figcaption></figure>
 <figure class="fig"><svg viewBox="0 0 330 210" width="330" role="img" aria-label="H 對 s 的圖，裡面線性上升外面 1/s 下降">
 <line x1="40" y1="180" x2="325" y2="180" stroke="var(--mute)"/><line x1="40" y1="190" x2="40" y2="15" stroke="var(--mute)"/>
@@ -426,7 +426,7 @@ $\ a\lt r\lt b:\ \mathbf E=\dfrac{Q}{4\pi\epsilon r^2}\hat{\mathbf r}$，$\ r\gt
 <line x1="40" y1="180" x2="120" y2="60" stroke="var(--red)" stroke-width="3"/>
 <polyline points="120,60.0 130,73.3 140,84.0 150,92.7 160,100.0 170,106.2 180,111.4 190,116.0 200,120.0 210,123.5 220,126.7 230,129.5 240,132.0 250,134.3 260,136.4 270,138.3 280,140.0 290,141.6 300,143.1 310,144.4 320,145.7" fill="none" stroke="var(--red)" stroke-width="3"/>
 <line x1="120" y1="180" x2="120" y2="60" stroke="var(--mute)" stroke-dasharray="3 3"/><text x="120" y="198" fill="var(--ink)" font-size="13" text-anchor="middle">R</text>
-<text x="56" y="110" fill="var(--ink)" font-size="12">Is/(2πR²)</text><text x="200" y="120" fill="var(--ink)" font-size="12">I/(2πs)</text>
+<text x="48" y="78" fill="var(--ink)" font-size="12">Is/(2πR²)</text><text x="200" y="98" fill="var(--ink)" font-size="12">I/(2πs)</text>
 </svg><figcaption>H 在 s=R 連續，B 在裡面要多乘 μ，所以在 R 會跳</figcaption></figure>
 </div>
 <div class="sol"><ol class="steps">
@@ -459,7 +459,7 @@ $\ a\lt r\lt b:\ \mathbf E=\dfrac{Q}{4\pi\epsilon r^2}\hat{\mathbf r}$，$\ r\gt
 <text x="80" y="238" fill="var(--ink)" font-size="13">a</text><text x="170" y="238" fill="var(--ink)" font-size="13">b − a</text>
 <path d="M170,90 l10,10" stroke="var(--blue)" stroke-width="2.5" marker-end="url(#g8a)"/>
 <path d="M105,158 l-10,-10" stroke="var(--blue)" stroke-width="2.5" marker-end="url(#g8a)"/>
-<text x="150" y="80" fill="var(--blue)" font-size="12">外弧</text><text x="100" y="180" fill="var(--blue)" font-size="12">內弧反向</text>
+<text x="188" y="88" fill="var(--blue)" font-size="12">外弧</text><text x="126" y="142" fill="var(--blue)" font-size="12">內弧反向</text>
 <text x="48" y="90" fill="var(--mute)" font-size="12">直線對準 P：0</text>
 </svg><figcaption>(a) 兩段直線延長都過 P，貢獻 0</figcaption></figure>
 <figure class="fig"><svg viewBox="0 0 300 250" width="300" role="img" aria-label="半圓接兩條半無限長導線">
@@ -491,8 +491,8 @@ $\ a\lt r\lt b:\ \mathbf E=\dfrac{Q}{4\pi\epsilon r^2}\hat{\mathbf r}$，$\ r\gt
 <p class="src">上板 $+\sigma$、下板 $-\sigma$，一起以 $v$ 移動。(a) 板間與板外的 $\mathbf B$ (b) 上板單位面積磁力 (c) 多快時磁力等於電力？</p>
 <figure class="fig"><svg viewBox="0 0 420 220" width="420" role="img" aria-label="兩片移動的帶電平板與安培迴路">
 <defs><marker id="g9a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ink)"/></marker></defs>
-<line x1="40" y1="70" x2="320" y2="70" stroke="var(--red)" stroke-width="5"/><text x="20" y="76" fill="var(--red)" font-size="15">+σ</text>
-<line x1="40" y1="150" x2="320" y2="150" stroke="var(--blue)" stroke-width="5"/><text x="20" y="156" fill="var(--blue)" font-size="15">−σ</text>
+<line x1="40" y1="70" x2="320" y2="70" stroke="var(--red)" stroke-width="5"/><text x="12" y="76" fill="var(--red)" font-size="15">+σ</text>
+<line x1="40" y1="150" x2="320" y2="150" stroke="var(--blue)" stroke-width="5"/><text x="12" y="156" fill="var(--blue)" font-size="15">−σ</text>
 <line x1="330" y1="70" x2="390" y2="70" stroke="var(--ink)" stroke-width="2" marker-end="url(#g9a)"/><text x="395" y="75" fill="var(--ink)" font-size="14">v</text>
 <line x1="330" y1="150" x2="390" y2="150" stroke="var(--ink)" stroke-width="2" marker-end="url(#g9a)"/><text x="395" y="155" fill="var(--ink)" font-size="14">v</text>
 <text x="120" y="62" fill="var(--red)" font-size="12">K = σv →</text><text x="120" y="170" fill="var(--blue)" font-size="12">K = σv ←（電荷負）</text>
@@ -573,7 +573,7 @@ $\ a\lt r\lt b:\ \mathbf E=\dfrac{Q}{4\pi\epsilon r^2}\hat{\mathbf r}$，$\ r\gt
 <defs><marker id="g12a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--red)"/></marker></defs>
 <rect x="20" y="140" width="360" height="110" fill="var(--soft)"/>
 <line x1="20" y1="140" x2="380" y2="140" stroke="var(--ink)" stroke-width="2"/>
-<text x="300" y="232" fill="var(--blue)" font-size="14">介質 χe（z＜0）</text><text x="300" y="132" fill="var(--ink)" font-size="13">z = 0</text>
+<text x="30" y="200" fill="var(--blue)" font-size="14">介質 χe（z＜0）</text><text x="300" y="132" fill="var(--ink)" font-size="13">z = 0</text>
 <circle cx="200" cy="60" r="8" fill="var(--red)"/><text x="212" y="56" fill="var(--red)" font-size="15">q</text>
 <circle cx="200" cy="220" r="8" fill="none" stroke="var(--blue)" stroke-width="2" stroke-dasharray="3 2"/><text x="212" y="226" fill="var(--blue)" font-size="14">像電荷 qb（在 z = −d）</text>
 <line x1="185" y1="60" x2="185" y2="140" stroke="var(--ink)"/><text x="170" y="104" fill="var(--ink)" font-size="13">d</text>
@@ -584,7 +584,7 @@ $\ a\lt r\lt b:\ \mathbf E=\dfrac{Q}{4\pi\epsilon r^2}\hat{\mathbf r}$，$\ r\gt
 <li><b>寫：</b>$\rho_b=-\dfrac{\chi_e}{1+\chi_e}\rho_f=0$，只有 $z=0$ 有 $\sigma_b=\mathbf P\cdot\hat{\mathbf z}=\epsilon_0\chi_eE_z$。
 <span class="why">怎麼想：介質裡沒有自由電荷，所以沒有體 bound charge。介質的上表面向外法向量是 $+\hat{\mathbf z}$，$E_z$ 是介質內緊貼表面的總場。</span></li>
 <li><b>寫：</b>$E_z=\underbrace{-\dfrac{1}{4\pi\epsilon_0}\dfrac{qd}{(r^2+d^2)^{3/2}}}_{q\text{ 的}}\underbrace{-\dfrac{\sigma_b}{2\epsilon_0}}_{\sigma_b\text{ 自己的}}$
-<span class="why">怎麼想：$q$ 的場在平面上往下的分量是 $\frac{q}{4\pi\epsilon_0\mathscr r^2}\cdot\frac{d}{\mathscr r}$，往下所以負號。面電荷在自己正下方產生 $\frac{\sigma_b}{2\epsilon_0}$ 往下的場。</span></li>
+<span class="why">怎麼想：$q$ 到平面上那點的距離是 $\sqrt{r^2+d^2}$，$r$ 是那點離原點多遠。場的大小 $\frac{q}{4\pi\epsilon_0(r^2+d^2)}$ 乘上往下的比例 $\frac{d}{\sqrt{r^2+d^2}}$，往下所以負號。面電荷在自己正下方的場，$z$ 分量是 $-\frac{\sigma_b}{2\epsilon_0}$。</span></li>
 <li><b>寫：</b>代回第 1 步解 $\sigma_b$：$\sigma_b=-\dfrac{1}{2\pi}\dfrac{\chi_e}{\chi_e+2}\dfrac{qd}{(r^2+d^2)^{3/2}}$
 <span class="why">怎麼想：$\sigma_b$ 出現在等號兩邊，移項得 $\sigma_b(1+\frac{\chi_e}{2})=-\frac{\chi_eqd}{4\pi(r^2+d^2)^{3/2}}$。</span></li>
 <li><b>寫：</b>$q_b=\displaystyle\int_0^\infty\sigma_b\,2\pi r\,dr=-\frac{\chi_e}{\chi_e+2}q$
@@ -1637,12 +1637,12 @@ $$\mathbf M=\chi_m\mathbf H,\qquad\mathbf B=\mu_0(\mathbf H+\mathbf M)=\mu_0(1+\
 <path d="M50,196 C 100,190 132,180 150,172 C 172,162 190,144 196,120 C 206,85 228,52 250,44" fill="none" stroke="var(--red)" stroke-width="3.5"/>
 <path d="M118,84 l-8,8" stroke="var(--red)" stroke-width="2" marker-end="url(#a3)"/>
 <path d="M182,156 l8,-8" stroke="var(--red)" stroke-width="2" marker-end="url(#a3)"/>
-<circle cx="150" cy="68" r="4" fill="var(--ink)"/><text x="156" y="62" fill="var(--ink)" font-size="13">Mr</text>
+<circle cx="150" cy="68" r="4" fill="var(--ink)"/><text x="142" y="58" fill="var(--ink)" font-size="13" text-anchor="end">Mr</text>
 <circle cx="150" cy="172" r="4" fill="var(--ink)"/><text x="156" y="188" fill="var(--ink)" font-size="13">−Mr</text>
-<circle cx="104" cy="120" r="4" fill="var(--ink)"/><text x="100" y="138" fill="var(--ink)" font-size="13" text-anchor="end">−Hc</text>
-<circle cx="196" cy="120" r="4" fill="var(--ink)"/><text x="200" y="112" fill="var(--ink)" font-size="13">Hc</text>
+<circle cx="104" cy="120" r="4" fill="var(--ink)"/><text x="96" y="112" fill="var(--ink)" font-size="13" text-anchor="end">−Hc</text>
+<circle cx="196" cy="120" r="4" fill="var(--ink)"/><text x="202" y="138" fill="var(--ink)" font-size="13">Hc</text>
 <text x="250" y="34" fill="var(--ink)" font-size="13" text-anchor="middle">飽和 Ms</text>
-<text x="214" y="100" fill="var(--mute)" font-size="12">初始曲線</text>
+<text x="288" y="205" fill="var(--mute)" font-size="12" text-anchor="end">虛線：初始曲線</text>
 </svg>
 <figcaption>(b) 鐵磁：虛線從原點出發到飽和，之後只在實線迴圈上繞，逆時針</figcaption>
 </figure>
